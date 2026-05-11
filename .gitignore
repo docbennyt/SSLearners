@@ -1,0 +1,34 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+/.packages
+/.flutter-plugins
+/.flutter-plugins-dependencies
+pubspec.lock
+
+# Build outputs
+build/
+flutter_build/
+
+# IntelliJ / Android Studio
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+
+# Generated plugin registrant (iOS/Android)
+/.gradle/
+/.gradle-wrapper/
+
+# Firebase files
+google-services.json
+GoogleService-Info.plist
+
+# Obscure files
+*.log
